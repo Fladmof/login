@@ -1,0 +1,112 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    background: url(image/img.jpg);
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+/*backdrop-filter: blur() Ofusca o fundo*/
+main {
+    border: 1px solid rgba(255, 255, 255, 0.264);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.186);
+    backdrop-filter: blur(20px);
+}
+
+.login {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.remove {
+    color: white;
+    font-weight: 800;
+    border: none;
+    background: transparent;
+    outline: none;
+}
+.input-box {
+    display: flex;
+    border: 1px solid rgba(255, 255, 255, 0.393);
+    border-radius: 24px;
+    padding: 10px;
+    margin-bottom: 10px;
+    color: white;
+    width: 300px;
+    gap: 30px;
+    align-content: space-evenly;
+    position: relative;
+}
+
+ /*Permite trabalhar com o valor que está dentro do input
+ e quando começo a escrever, ele desaparece automaticamente*/
+.input-box input::placeholder  {
+    color: white;
+} 
+
+/*Fazendo o icon se ajustar*/
+.input-box i {
+    position: absolute;
+    right: 20px;
+}
+
+.input-box img {
+    position: absolute;
+    width: 20px;
+    right: 20px;
+}
+
+button {
+    background-color: white;
+    padding: 0 150px;
+    border: none;
+    height: 40px;
+    font-weight: 700;
+    border-radius: 20px;
+}
+button:hover {
+    background-color: black;
+    color: white;
+    transition: 0.5s;
+}
+
+#organazing {
+    display: flex;
+    align-content: space-evenly;
+    gap: 100px;
+    margin: 15px 0;
+    color: white;
+    font-size: 10pt;
+}
+
+.register {
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+
+a:hover {
+    text-decoration: underline;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+i {
+    color: white;
+}
